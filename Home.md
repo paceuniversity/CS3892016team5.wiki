@@ -3,8 +3,8 @@
 ###**Team Members**
 |     Evis    |      Brayan     |    Gabriel   |     Ian      |
 |:-------------:|:-------------:|:------------:|:------------:|
-| ![evis](http://i.imgur.com/eQHRhrm.jpg?2) | ![brayan](http://i.imgur.com/1vZn1BF.jpg?1) |              |               |
-| Product Owner | Scrum Master |  Developer |  Developer  |
+| ![evis](http://i.imgur.com/eQHRhrm.jpg?2) | ![brayan](http://i.imgur.com/1vZn1BF.jpg?1) | ![](http://i.imgur.com/slpoDsR.jpg?2)             |               |
+| Developer | Scrum Master |  Product Owner |  Developer  |
 | el01403n@pace.edu  | bk29400n@pace.edu | gr06604n@pace.edu  |             |
 
 
