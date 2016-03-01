@@ -11,3 +11,8 @@
 ###**Calendar**
 
 [Project Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k@group.calendar.google.com&ctz=America/New_York)
+
+###**What is Mutirão?**###
+The app is a tool to help people find, promote and organize a very specific, very common in Brazil, type of communal work called “mutirão”. The app is going to use Facebook to leverage reach of the promotion and will use geolocation info so people can see nearby “mutirões” to participate.
+
+ 
