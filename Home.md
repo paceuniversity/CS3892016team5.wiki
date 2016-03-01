@@ -1,11 +1,11 @@
 #**Mutirão**
 
 ###**Team Members**
-|     Brayan    |      Evis     |    Gabriel   |     Ian      |
+|     Evis    |      Brayan     |    Gabriel   |     Ian      |
 |:-------------:|:-------------:|:------------:|:------------:|
-| ![brayan](http://i.imgur.com/1vZn1BF.jpg?1)          | ![evis](http://i.imgur.com/Z25eMMw.jpg?1)               |              |              |
-|               |               |              |              |
-|               |               |              |              |
+| ![evis](http://i.imgur.com/eQHRhrm.jpg?2) | ![brayan](http://i.imgur.com/1vZn1BF.jpg?1) |              |               |
+| Product Owner | Scrum Master |  Developer |  Developer  |
+| el01403n@pace.edu  | bk29400n@pace.edu | gr06604n@pace.edu  |             |
 
 
 ###**Calendar**
