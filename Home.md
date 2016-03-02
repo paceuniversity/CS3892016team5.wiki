@@ -15,6 +15,20 @@ The app is a tool to help people find, promote and organize a very specific, ver
 [Idea Proposal] (https://github.com/paceuniversity/CS3892016team5/wiki/Idea-Page)
 
 
-###**Calendar**
+###**Calendar**###
 
 [Project Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k@group.calendar.google.com&ctz=America/New_York)
+
+###**Product Backlog**###
+* Link to the issues labelled by ‘Product Backlog’
+
+###**Architecture & Design**###
+* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+###**Content**###
+* Link to the content (questionnaire, pictures, links etc…)
+* This may be in GitHub issues and labelled as Content
+* We need to have access to all the content in one click!
+
+###**Sprints**###
+
