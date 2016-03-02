@@ -17,7 +17,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 
 ###**Calendar**###
 
-[Project Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k@group.calendar.google.com&ctz=America/New_York)
+* [Project Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k@group.calendar.google.com&ctz=America/New_York)
 
 ###**Product Backlog**###
 * [Mutirão - Product Backlog] (https://github.com/paceuniversity/CS3892016team5/wiki/Product-Backlog)
@@ -26,9 +26,9 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ###**Content**###
-* Link to the content (questionnaire, pictures, links etc…)
-* This may be in GitHub issues and labelled as Content
-* We need to have access to all the content in one click!
+* Questionnaire
+* Pictures
+* Links
 
 ###**Sprints**###
 
