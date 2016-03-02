@@ -41,3 +41,5 @@ The app is a tool to help people find, promote and organize a very specific, ver
 ###**Communication**###
 * [Communication] (https://github.com/paceuniversity/CS3892016team5/wiki/Communications)
 
+###**Tools**###
+* [Tools] (https://github.com/paceuniversity/CS3892016team5/wiki/Tools)
