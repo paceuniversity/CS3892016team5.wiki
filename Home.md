@@ -20,7 +20,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 [Project Calendar](https://calendar.google.com/calendar/embed?src=9u0drlavga9hcdbi91q3opo59k@group.calendar.google.com&ctz=America/New_York)
 
 ###**Product Backlog**###
-* Link to the issues labelled by ‘Product Backlog’
+* [Mutirão - Product Backlog] (https://github.com/paceuniversity/CS3892016team5/wiki/Product-Backlog)
 
 ###**Architecture & Design**###
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
