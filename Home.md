@@ -26,9 +26,19 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
 
 ###**Content**###
-* Questionnaire
-* Pictures
-* Links
+* [Questionnaire] (https://github.com/paceuniversity/CS3892016team5/wiki/Questionnaire)
+* [Pictures] (https://github.com/paceuniversity/CS3892016team5/wiki/Pictures)
+* [Links] (https://github.com/paceuniversity/CS3892016team5/wiki/Links)
 
 ###**Sprints**###
+* [Sprint 1] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-1)
+* [Sprint 2] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-2)
+* [Sprint 3] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-3)
+
+###**Process Description**###
+* Reflection on the process used during the project (to be done at the end of the semester)
+
+###**Communication**###
+
+
 
