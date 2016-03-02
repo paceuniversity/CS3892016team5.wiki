@@ -35,3 +35,5 @@ The user that want to organize one social action will register the event in the 
 * Cross platform compatibility – How we will focus on communitarian services, our product must be available at least in the two predominant mobile OS in brazil (Android and iOS) or/and in a mobile-compatible web version. 
  
 **What similar apps exist on the market? (at least 5 apps with links and descriptions)**
+
+Back to [Home] (https://github.com/paceuniversity/CS3892016team5/wiki)
