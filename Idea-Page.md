@@ -6,7 +6,7 @@
 
 The app is a tool to help people find, promote and organize a very specific, very common in Brazil, type of communal work called “mutirão”. The app is going to use Facebook to leverage reach of the promotion and will use geolocation info so people can nearby “mutirões” to participate.
  
-**What is/are the problem/s you want to solve?**
+**What is are the problems you want to solve?**
 * Mutirão will try to solve the difficulties of the person who organizes the social action to reach the people who want to collaborate on their projects.
 * Mutirão will help new people to get involved in communal work.
  
