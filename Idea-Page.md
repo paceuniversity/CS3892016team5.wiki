@@ -14,7 +14,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * People who want to get together to solve social issues in Brazil.
 * NGOs and Nonprofits.
  
-**How will this app solve the tackled problem/s? Provide a vision statement.**
+**How will this app solve the tackled problems? Provide a vision statement.**
 
 The user that want to organize one social action will register the event in the app and who want to contribute will be able to demonstrate interest to participate through the app.  
  
