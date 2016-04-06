@@ -23,7 +23,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * [Mutirão - Product Backlog] (https://github.com/paceuniversity/CS3892016team5/wiki/Product-Backlog)
 
 ###**Architecture & Design**###
-* Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+* [Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 
 ###**Content**###
 * [Questionnaire] (https://github.com/paceuniversity/CS3892016team5/wiki/Questionnaire)
