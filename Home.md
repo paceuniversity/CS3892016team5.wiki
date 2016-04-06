@@ -32,7 +32,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * [Links] (https://github.com/paceuniversity/CS3892016team5/wiki/Links)
 
 ###**Sprints**###
-* [Sprint 1] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-1)
+* [Sprint 1] (https://github.com/paceuniversity/CS3892016team5/wiki/Retrospective)
 * [Sprint 2] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-2)
 * [Sprint 3] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-3)
 
