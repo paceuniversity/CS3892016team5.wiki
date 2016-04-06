@@ -1,4 +1,4 @@
-# Retrospective
+# **Retrospective**
 **Sprint goal:** Implement the 5 US:
 
 1. US1 – Main Screen
