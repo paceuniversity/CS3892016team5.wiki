@@ -24,7 +24,6 @@ The app is a tool to help people find, promote and organize a very specific, ver
 
 ###**Architecture & Design**###
 * [Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
-* [Retrospective] (https://github.com/paceuniversity/CS3892016team5/wiki/Retrospective)
 
 ###**Content**###
 * [Questionnaire] (https://github.com/paceuniversity/CS3892016team5/wiki/Questionnaire)
