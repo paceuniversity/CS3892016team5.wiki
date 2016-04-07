@@ -31,7 +31,7 @@
 #####Burndown chart for the sprint
 
 
-Work Time (hrs) (Coding)
+Work Time (hrs)
 * Evis: 3
 * Brayan: 1.5
 * Ian: 1.5
