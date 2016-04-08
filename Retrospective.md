@@ -32,10 +32,10 @@
 
 
 Work Time (hrs)
-* Evis: 3
-* Brayan: 1.5
-* Ian: 1.5
-* Gabriel: 2
+* Evis: 5
+* Brayan: 5
+* Ian: 5
+* Gabriel: 5
 
 
 
