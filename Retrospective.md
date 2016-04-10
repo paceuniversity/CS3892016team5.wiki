@@ -10,6 +10,20 @@
 ##### Number of stories planned versus implemented #####
 * We have implemented all the user stories that we planned for Sprint 1
 
+(Sprint 1)
+Assigned to Evis:
+US1 - Complete
+US2 - Complete
+US3 - Complete 
+US4 - Complete
+US5 - Complete
+
+Assigned to Gabriel/ Ian/ Brayan:
+Github Wiki - Complete
+Product Backlog - Complete
+Issues - Comlete
+
+
 ##### Planned versus actual velocity #####
 * We were able to do more than we planned, therefore going forward we should be on track to complete future US.
 
