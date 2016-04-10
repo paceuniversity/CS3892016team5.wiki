@@ -12,16 +12,16 @@
 
 (Sprint 1)
 Assigned to Evis:
-US1 - Complete
-US2 - Complete
-US3 - Complete 
-US4 - Complete
-US5 - Complete
+* US1 - Complete
+* US2 - Complete
+* US3 - Complete 
+* US4 - Complete
+* US5 - Complete
 
 Assigned to Gabriel/ Ian/ Brayan:
-Github Wiki - Complete
-Product Backlog - Complete
-Issues - Comlete
+* Github Wiki - Complete
+* Product Backlog - Complete
+* Issues - Complete
 
 
 ##### Planned versus actual velocity #####
