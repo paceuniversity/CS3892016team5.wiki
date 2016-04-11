@@ -14,7 +14,7 @@
 
 1. Implemented all 5 user stories. Was able to fix any location bugs as well as create placeholders for future code.
 
-2. Today I will create my own branch from the master branch and work on any new features.
+2. Today I will create my own branch from the master branch and work on any new features. My branch will be called develop.
 
 3. Current Obstacle: Creating mockup data for database.
 
@@ -30,7 +30,7 @@
 
 **Evis**
 
-1. Was able to implement UI features as well as transitions. Implemented the selected Cocoapods and log in screen. Created the master branch so that team members can clone the code and begin working on any new features.
+1. Was able to implement UI features as well as transitions. Implemented the selected Cocoapods and log in screen.
 
 2. Today I will work on UI graphics.
 
@@ -50,6 +50,6 @@
 
 1. I began to draw out the early features of the application. With prior experience in Mapkit, I was able to plan out how to design the Ui as well as some functionality of the app.
 
-2. I started implementing the core features of the app.
+2. I started implementing the core features of the app. Create the master branch so that team members can clone the code and begin working on any new features.
 
 3. Current obstacles for me were graphical design. I do not have much experience with UI graphics.
