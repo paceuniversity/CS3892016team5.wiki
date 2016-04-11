@@ -25,8 +25,10 @@ The app is a tool to help people find, promote and organize a very specific, ver
 ###**Architecture & Design**###
 * [Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 
-  1. Mapkit - Apple's default map implementation Classes/ delegates
-  2. CocoaPods - Open source libraries to help implement certain features such as transitioning in our app 
+  1. Mapkit - Apple's default map implementation Classes/delegates
+  2. CocoaPods - Open source libraries/command line tools to help implement certain features such as Firebase
+  3. Viewcontrollers/Scenes - The core functions of our application
+  4. TableViews - A controller to implements lists/interactions with our app
  
 
 
