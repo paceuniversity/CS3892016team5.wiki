@@ -10,6 +10,14 @@
 
 3. Nothing has impeded my progress thus far as I have contributed a fair amount of work and worked closely with my team members in helping further consolidate our app
 
+**Evis**
+
+1. Implemented all 5 user stories. Was able to fix any location bugs as well as create placeholders for future code.
+
+2. Today I will create my own branch from the master branch and work on any new features.
+
+3. Current Obstacle: Creating mockup data for database.
+
 ###**3/30 Scrum**
 
 **Brayan**
@@ -20,6 +28,14 @@
 
 3. An obstacle is how to implement Firebase as we do not have major database experience.
 
+**Evis**
+
+1. Was able to implement UI features as well as transitions. Implemented the selected Cocoapods and log in screen. Created the master branch so that team members can clone the code and begin working on any new features.
+
+2. Today I will work on UI graphics.
+
+3. Current obstacles: Creating code place holders for future implementation of database.
+
 ###**3/28 Scrum**
 
 **Brayan**
@@ -29,3 +45,11 @@
 2. Going forward I will submit my input on the UI of Mutirao and how the layout should be implemented.
 
 3. The main obstacle for me is lack of significant coding experience in Swift.
+
+**Evis**
+
+1. I began to draw out the early features of the application. With prior experience in Mapkit, I was able to plan out how to design the Ui as well as some functionality of the app.
+
+2. I started implementing the core features of the app.
+
+3. Current obstacles for me were graphical design. I do not have much experience with UI graphics.
