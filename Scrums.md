@@ -16,7 +16,7 @@
 
 2. Today I will create my own branch from the master branch and work on any new features. My branch will be called develop.
 
-3. Current Obstacle: Creating mockup data for database.
+3. Current Obstacle: Communications. Communicating in our team is taking longer than it should.
 
 ###**3/30 Scrum**
 
