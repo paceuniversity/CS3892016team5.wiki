@@ -12,7 +12,7 @@
 
 **Evis**
 
-1. Implemented all 5 user stories. Was able to fix any location bugs as well as create placeholders for future code.
+1. Implemented all 5 user stories. Was able to fix any location bugs as well as create placeholders for future code. Was able to implement early features of the database. Using firebase and Json, I was able to implement some features of Firebase.
 
 2. Today I will create my own branch from the master branch and work on any new features. My branch will be called develop.
 
