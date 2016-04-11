@@ -32,6 +32,7 @@ The app is a tool to help people find, promote and organize a very specific, ver
 
 ###**Sprints**###
 * [Sprint 1 Retrospective] (https://github.com/paceuniversity/CS3892016team5/wiki/Retrospective)
+         * [Scrums] (https://github.com/paceuniversity/CS3892016team5/wiki/Scrums)
 * [Sprint 2] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-2)
 * [Sprint 3] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-3)
 
