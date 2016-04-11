@@ -48,7 +48,10 @@ The app is a tool to help people find, promote and organize a very specific, ver
 * Reflection on the process used during the project (to be done at the end of the semester)
 
 ###**Communication**###
-* [Communication] (https://github.com/paceuniversity/CS3892016team5/wiki/Communications)
+> - Slack App
+> - Email
+> - Text
+> - In-Class Meetings
 
 ###**Tools**###
 * [Tools] (https://github.com/paceuniversity/CS3892016team5/wiki/Tools)
