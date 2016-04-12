@@ -20,9 +20,9 @@
 
 **Ian**
 
-1. I designed the architecture and came up with the database for the app.
+1. I designed the architecture and came up with the database for the app. I started uploading code for the database on the project.
 
-2. I started uploading code for the database on the project.
+2. Added Fabric and Crashlytics pods to project allowing Analytics and sending the app for tester.
 
 3. Current obstacle: Understanding Firebase main structure and familiarizing with functions.
 
