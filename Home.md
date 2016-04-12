@@ -23,6 +23,8 @@ The app is a tool to help people find, promote and organize a very specific, ver
 > - [Mutirão - Product Backlog] (https://github.com/paceuniversity/CS3892016team5/wiki/Product-Backlog)
 
 ###**Architecture & Design**###
+![Architecture Design](https://drive.google.com/open?id=0Bwl3yCng7xrDVXI0VF81WFJwbG8)
+
 *[Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 
 > -  1. Mapkit - Apple's default map implementation Classes/delegates
@@ -55,3 +57,4 @@ The app is a tool to help people find, promote and organize a very specific, ver
 
 ###**Tools**###
 * [Tools] (https://github.com/paceuniversity/CS3892016team5/wiki/Tools)
+
