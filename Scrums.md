@@ -18,6 +18,14 @@
 
 3. Current Obstacle: Communications. Communicating in our team is taking longer than it should.
 
+**Ian**
+
+1. I designed the architecture and came up with the database for the app.
+
+2. I started uploading code for the database on the project.
+
+3. Current obstacle: Understanding Firebase main structure and familiarizing with functions.
+
 ###**3/30 Scrum**
 
 **Brayan**
@@ -36,6 +44,12 @@
 
 3. Current obstacles: Creating code place holders for future implementation of database.
 
+**Ian**
+
+1. Helped the group decide for the final logo version. I reviewed some of the layout developed giving suggestions of how to implement the code considering the futures implementations.
+
+2. Current obstacle: The shortage of tasks to do. We planned way less than we could do.
+
 ###**3/28 Scrum**
 
 **Brayan**
@@ -53,3 +67,11 @@
 2. I started implementing the core features of the app. Create the master branch so that team members can clone the code and begin working on any new features.
 
 3. Current obstacles for me were graphical design. I do not have much experience with UI graphics.
+
+**Ian**
+
+1. I started working in the logo together with Gabriel. I came up with a version which was proposed to the team.
+
+2. I reviewed the code uploaded and gave support with programming questions.
+
+3. The main obstacle was my lack of designing skills.
