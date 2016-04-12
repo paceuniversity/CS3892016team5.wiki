@@ -23,6 +23,11 @@ The app is a tool to help people find, promote and organize a very specific, ver
 > - [Mutirão - Product Backlog] (https://github.com/paceuniversity/CS3892016team5/wiki/Product-Backlog)
 
 ###**Architecture & Design**###
+We chose to implement Firebase as our back-end system. The service offers a NOSQL database that can be used to store and retrieve data. It offers an API that uses JSON for its transactions, so the whole content of the database can be thought as a JSON file.
+When architecting for Firebase, some design decisions were made. First of all, structures should be as flat as possible, making easy to access data without having to download the whole JSON structure, just by accessing the necessary keys.
+In order to represent couples data relations, Firebase suggest always using the key (imagine a dictionary) associated with desired data as the ID for the relation.
+As we can see on the image below, there are two main entities: User and Events. Those entities will mainly hold all the information need for the App.
+We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
 ![Architecture Design](http://i.imgur.com/CijChr3.png)
 
 *[Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
@@ -57,4 +62,3 @@ The app is a tool to help people find, promote and organize a very specific, ver
 
 ###**Tools**###
 * [Tools] (https://github.com/paceuniversity/CS3892016team5/wiki/Tools)
-
