@@ -28,7 +28,7 @@ When architecting for Firebase, some design decisions were made. First of all, s
 In order to represent couples data relations, Firebase suggest always using the key (imagine a dictionary) associated with desired data as the ID for the relation.
 As we can see on the image below, there are two main entities: User and Events. Those entities will mainly hold all the information need for the App.
 We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
-![Architecture Design](http://i.imgur.com/CijChr3.png)
+![Architecture Design](http://i.imgur.com/CijChr3.png) [[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]
 
 *[Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 
