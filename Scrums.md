@@ -10,7 +10,7 @@
 
 3. No obstacles are impeding my work as of now.
 
-** Gabriel **
+**Gabriel**
 
 1. Since the last scrum, I've been working to maintain updated the product backlog and also, I've done some exercises in Swift and iOS development. 
 
