@@ -1,5 +1,15 @@
 #**Scrums**
 
+###**4/13 Scrum**
+
+**Brayan**
+
+1. Since the last scrum I worked on polishing the Wiki, in order to make it more organized. 
+
+2. For the next scrum I want to work on our back-end system, Firebase.
+
+3. No obstacles are impeding my work as of now.
+
 ###**4/4 Scrum**
 
 **Brayan**
