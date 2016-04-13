@@ -10,6 +10,15 @@
 
 3. No obstacles are impeding my work as of now.
 
+** Gabriel **
+
+1. Since the last scrum, I've been working to maintain updated the product backlog and also, I've done some exercises in Swift and iOS development. 
+
+2. For the next scrum, I will try to develop some code with Ian and put it on Git
+
+3. Understand how firebase and noSQL databases work. 
+
+
 ###**4/4 Scrum**
 
 **Brayan**
@@ -36,6 +45,14 @@
 
 3. Current obstacle: Understanding Firebase main structure and familiarizing with functions.
 
+**Gabriel**
+
+1. I began to understand how to apply cocoa pod on iOS project and work with it.
+
+2. For the next week/scrum, I will star to work on tests with NoSQL databases.
+
+3. Since I don't have any experience with Swift, understand the developed code has been a little bit challenging to me.
+
 ###**3/30 Scrum**
 
 **Brayan**
@@ -59,6 +76,14 @@
 1. Helped the group decide for the final logo version. I reviewed some of the layout developed giving suggestions of how to implement the code considering the futures implementations.
 
 2. Current obstacle: The shortage of tasks to do. We planned way less than we could do.
+
+**Gabriel**
+
+1. Presented all logo proposals and help the team to decide which one is better.
+
+2. Since the last Scrum I've learned how to import a project into xCode and basics of cocoa pod using.
+
+3. Current obstacle, Try to be useful even though I don't know much about iOS development.  
 
 ###**3/28 Scrum**
 
@@ -85,3 +110,11 @@
 2. I reviewed the code uploaded and gave support with programming questions.
 
 3. The main obstacle was my lack of designing skills.
+
+**Gabriel**
+
+1. Start to drown the logo/icon proposes.
+
+2. For the next Scrum, I will start to study iOS development.
+
+3. Due to my lack of knowledge in iOS development, I have to study for a few weeks to be able to help the team.
