@@ -18,6 +18,13 @@
 
 3. Understand how firebase and noSQL databases work. 
 
+**Evis**
+
+1. I fixed a few bugs and made some layout changes to the app. Worked on a feature to show and delete events (w/o Firebase yet). I fixed up a bunch of stuff on the wiki and fixed some merge conflicts on the develop branch.
+
+2. Tonight I will be working on some database material, most likely this will move into next week due to some other work.
+
+3. There is no major conflicts. I am trying to keep track of time as much as possible, especially now that the presentation date was confirmed.
 
 ###**4/4 Scrum**
 
