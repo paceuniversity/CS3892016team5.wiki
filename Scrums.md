@@ -26,6 +26,14 @@
 
 3. There is no major conflicts. I am trying to keep track of time as much as possible, especially now that the presentation date was confirmed.
 
+**Ian**
+
+1. Since the last scrum I worked on the database design and inviting members to the Firebase system. 
+
+2. For the next scrum I want to implement all the main database functionalities inside the app.
+
+3. I need to learn more about Firebase and how to implement good practices at iOS.
+
 ###**4/4 Scrum**
 
 **Brayan**
