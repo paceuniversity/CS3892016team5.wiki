@@ -6,7 +6,7 @@
 
 1. I did testing on how the our app communicates with out database when a new user signs up with Mutirao. I also reviewed whether the app throws an printed error if a log-in or sign-up fails.
 
-2. For the next scrum I want to catch any discrepancies or bugs in our app. If a username profile already exists on the database, we want our app to print an error to whomever wants to signs up with that same username.
+2. For the next scrum I want to catch any discrepancies or bugs in our app. As an example, if a username profile already exists on the database, we want our app to print an error to whomever wants to signs up with that same username.
 
 3. I have a very important midterm early next week that might take time away from this class temporarily.
 
