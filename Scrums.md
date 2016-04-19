@@ -10,6 +10,15 @@
 
 3. I have a very important midterm early next week that might take time away from this class temporarily.
 
+**Evis**
+
+1. I reviewed Ian's new implementations of the database and how it interacts with the app. 
+
+2. I plan to add on to Ian's contributions by showing an error view when user is unable to log in. I also plan to fix up the sign up function and the profile view of the app. Creating the events form is still in alpha and will need to be worked on. 
+
+3. There are no conflicts that prevent me from accomplishing my tasks at the moment.
+
+
 ###**4/13 Scrum**
 
 **Brayan**
