@@ -1,4 +1,6 @@
-**Sprint goal:** Implement the 5 US
+# Sprint 2 Retrospective
+
+**Sprint goal:** Implement 8 user stories
 
 1. US3: Share events (Social Networks, E-mail)
 2. US4: Edit my events
@@ -16,6 +18,33 @@ Sprint 2 Assigned to Evis:
 * US11 - _Complete_
 
 Sprint 2 Assigned to Ian:
-* US27
- 
+* US27 - _Complete_
+* US7 - _Complete_
+
+Sprint 2 Assigned to Brayan:
+* US23 - _Complete_
+
+**Planned versus actual velocity**
+* We were able to do more than we planned, therefore going forward we should be on track to complete the next user stories.
+
+### Written Summary
+
+**What should the team start doing?**
+
+1. Getting directions on the map to an event
+2. Further linking the app to social media
+3. Further implement testing to detect bugs
+
+**What should the team stop doing?**
+
+The team will lessen the focus on the design of the app because the base of our UI is complete.
+
+**What should the team continue doing?**
+
+The team will continue collaborating on Slack and in group meeting in the overall planning of implementation of US.
+
+**Status of the evolution of the Product Backlog**
+
+Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining 5 user stories (US10, US11, US20, US23, US27) were all given HIGH priority.## 
+
 
