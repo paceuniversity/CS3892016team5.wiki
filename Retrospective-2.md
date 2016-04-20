@@ -56,6 +56,7 @@ Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining
 
 ### Statistics from Github
 
+
 **CONTRIBUTORS**
 
 ![CONTRIBUTORS] (https://i.imgur.com/jvjaySU.png)
