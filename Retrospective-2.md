@@ -50,7 +50,7 @@ The team will continue collaborating on Slack and in group meeting in the overal
 
 **Status of the evolution of the Product Backlog**
 
-Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining 5 user stories (US10, US11, US20, US23, US27) were all given HIGH priority.## 
+Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining 5 user stories (US10, US11, US20, US23, US27) were all given HIGH priority. 
 
 
 ###**Burndown Chart (hours)**
