@@ -12,7 +12,7 @@
 8. US27: Implement Database (Firebase)
 
 **Number of stories planned versus implemented**
-* We have implement 8 out the 8 user stories for Sprint 2
+* We have implement 7 out the 8 user stories for Sprint 2
 
 Sprint 2 Assigned to Evis:
 > - US11 - _Complete_
@@ -23,7 +23,11 @@ Sprint 2 Assigned to Ian:
 * US10 - _Comlete_
 
 Sprint 2 Assigned to Brayan:
-> - US23 - _Complete_
+> - US23 - _In Progress_
+
+Sprint 2 Assigned to Gabriel
+> - US11 - _Complete_
+> - US23 - _In Progress_
 
 **Planned versus actual velocity**
 * We were able to do more than we planned, therefore going forward we should be on track to complete the next user stories.
@@ -53,7 +57,7 @@ Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining
 > - Evis: 10
 > - Brayan: 8
 > - Ian: 10
-> - Gabriel 7
+> - Gabriel 8
 
 ### Statistics from Github
 
