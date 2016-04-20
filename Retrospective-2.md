@@ -2,7 +2,7 @@
 
 **Sprint goal:** Implement 8 user stories
 
-1. US3: Share events (Social Networks, E-mail)
+>- US3: Share events (Social Networks, E-mail)
 2. US4: Edit my events
 3. US7: Demonstrate interest in an event
 4. US10: Add event pictures
@@ -15,14 +15,14 @@
 * We have implement 8 out the 8 user stories for Sprint 2
 
 Sprint 2 Assigned to Evis:
-* US11 - _Complete_
+> - US11 - _Complete_
 
 Sprint 2 Assigned to Ian:
-* US27 - _Complete_
+> - US27 - _Complete_
 * US7 - _Complete_
 
 Sprint 2 Assigned to Brayan:
-* US23 - _Complete_
+> - US23 - _Complete_
 
 **Planned versus actual velocity**
 * We were able to do more than we planned, therefore going forward we should be on track to complete the next user stories.
@@ -31,9 +31,9 @@ Sprint 2 Assigned to Brayan:
 
 **What should the team start doing?**
 
-1. Getting directions on the map to an event
-2. Further linking the app to social media
-3. Further implement testing to detect bugs
+> - 1. Getting directions on the map to an event
+> - 2. Further linking the app to social media
+> - 3. Further implement testing to detect bugs
 
 **What should the team stop doing?**
 
@@ -48,3 +48,21 @@ The team will continue collaborating on Slack and in group meeting in the overal
 Three user stories (US3, US4 and US7), were given MEDIUM priority. The remaining 5 user stories (US10, US11, US20, US23, US27) were all given HIGH priority.## 
 
 
+###**Burndown Chart (hours)**
+> - Evis: 10
+> - Brayan: 8
+> - Ian: 10
+> - Gabriel 7
+
+### Statistics from Github
+
+**TRAFFIC**
+
+![TRAFFIC] (http://i.imgur.com/bRbk985.png)
+
+**VISITORS**
+
+![VISITORS] (http://i.imgur.com/aSNVGps.png)
+
+**CODE FREQUENCY**
+![FREQUENCY] (https://i.imgur.com/Urw9Fut.png)
