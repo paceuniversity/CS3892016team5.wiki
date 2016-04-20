@@ -21,6 +21,7 @@ Sprint 2 Assigned to Ian:
 > - US27 - _Complete_
 * US7 - _Complete_
 * US10 - _Comlete_
+
 Sprint 2 Assigned to Brayan:
 > - US23 - _Complete_
 
