@@ -30,7 +30,6 @@ As we can see on the image below, there are two main entities: User and Events. 
 We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
 ![Architecture Design](http://i.imgur.com/CijChr3.png) [[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]
 
-*[Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 
 > -  1. Mapkit - Apple's default map implementation Classes/delegates
 > -  2. CocoaPods - Open source libraries/command line tools to help implement certain features such as Firebase
@@ -44,12 +43,12 @@ We can see an example of how a relationship between data works in Firebase looki
 > - [Pictures] (https://github.com/paceuniversity/CS3892016team5/wiki/Pictures)
 > - [Links] (https://github.com/paceuniversity/CS3892016team5/wiki/Links)
 
-###**Sprints**###
+###**Sprints/Demos/Scrums**###
 > - [Sprint 1 Retrospective] (https://github.com/paceuniversity/CS3892016team5/wiki/Retrospective)
-  * [Scrums] (https://github.com/paceuniversity/CS3892016team5/wiki/Scrums)
-  * [Demo] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
 > - [Sprint 2 Retrospective] (https://github.com/paceuniversity/CS3892016team5/wiki/Retrospective-2)
 > - [Sprint 3] (https://github.com/paceuniversity/CS3892016team5/wiki/Sprint-3)
+> - [Demos] (https://github.com/paceuniversity/CS3892016team5/tree/master/Demos)
+> - [Scrums] (https://github.com/paceuniversity/CS3892016team5/wiki/Scrums)
 
 ###**Process Description**###
 > - Reflection on the process used during the project (to be done at the end of the semester)
