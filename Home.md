@@ -30,7 +30,7 @@ As we can see on the image below, there are two main entities: User and Events. 
 We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
 
 
-|![Firebase](http://i.imgur.com/rNTvbwt.png?1)  |[[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]|
+|![Firebase](http://i.imgur.com/rNTvbwt.png?2)  |[[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]|
 
 
 > -  1. Mapkit - Apple's default map implementation Classes/delegates
