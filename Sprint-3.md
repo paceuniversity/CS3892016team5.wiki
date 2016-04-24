@@ -18,6 +18,13 @@
 * US7 - Demonstrate interest in an event
    * Allow volunteers to demonstrate interest in events. This will notify the event creator/manager that I want to attend or support that event
 * US13 - Edit my profile
-
+   * As a user, I need to be able to edit my account and keep it updated
+   * Change my profile picture
+* US14 - Set profile picture
+   * As a user, I want to be able to set my profile picture so other users can easily identify me.
+* US24 - App Help
+   * As a user, I want to have access to a knowledge base that gives guidance and explanations when needed about the app.
+* US25 - App About
+   * As a user, I want to see the version number of the app, release date and credit to the authors of the app.
 
 Back to [Home] (https://github.com/paceuniversity/CS3892016team5/wiki)
