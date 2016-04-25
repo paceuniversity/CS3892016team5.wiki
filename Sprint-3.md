@@ -10,17 +10,17 @@
 * US25 - App About
 
 ## Tasks
-* US3 - Share events **(Evis)**
+* US3 - Share events **(Ian)**
    * Place social media icons (Twitter, Facebook, Instagram, etc.)
    * Allow registered users to share events with their social media profiles
-* US4 - Edit my events **(Ian & Evis)**
+* US4 - Edit my events **(Ian)**
    * EX: Change date; change location; edit other event informations
-* US7 - Demonstrate interest in an event **(Ian & Evis)**
+* US7 - Demonstrate interest in an event **(Ian)**
    * Allow volunteers to demonstrate interest in events. This will notify the event creator/manager that I want to attend or support that event
-* US13 - Edit my profile **(Ian & Gabriel)**
+* US13 - Edit my profile **(Evis)**
    * As a user, I need to be able to edit my account and keep it updated
    * Change my profile picture
-* US14 - Set profile picture **(Ian & Gabriel)**
+* US14 - Set profile picture **(Evis)**
    * As a user, I want to be able to set my profile picture so other users can easily identify me.
 * US24 - App Help **(Brayan)**
    * As a user, I want to have access to a knowledge base that gives guidance and explanations when needed about the app.
