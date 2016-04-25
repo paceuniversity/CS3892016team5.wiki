@@ -1,6 +1,16 @@
 #**Scrums**
 
-###**4/18 Scrum**
+##**4/25 Scrum**
+
+**Brayan**
+
+1. I compiled out Sprint 3 planning and posted it on our wiki. Our next user stories have been assigned to each team member. 
+
+2. For the next scrum I want to have the About and Help pages started or near complete.
+
+3. With the exemption of some exams, nothing should be impeding my work.
+
+##**4/18 Scrum**
 
 **Brayan**
 
@@ -19,7 +29,7 @@
 3. There are no conflicts that prevent me from accomplishing my tasks at the moment.
 
 
-###**4/13 Scrum**
+##**4/13 Scrum**
 
 **Brayan**
 
@@ -53,7 +63,7 @@
 
 3. I need to learn more about Firebase and how to implement good practices at iOS.
 
-###**4/4 Scrum**
+##**4/4 Scrum**
 
 **Brayan**
 
@@ -87,7 +97,7 @@
 
 3. Since I don't have any experience with Swift, understand the developed code has been a little bit challenging to me.
 
-###**3/30 Scrum**
+##**3/30 Scrum**
 
 **Brayan**
 
@@ -119,7 +129,7 @@
 
 3. Current obstacle, Try to be useful even though I don't know much about iOS development.  
 
-###**3/28 Scrum**
+##**3/28 Scrum**
 
 **Brayan**
 
