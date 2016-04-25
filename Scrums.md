@@ -10,6 +10,15 @@
 
 3. With the exemption of some exams, nothing should be impeding my work.
 
+**Evis**
+
+1. I created placeholders for editing the user's profile within the app. The user should be able to add a picture, name, description. 
+
+2. I will be working on the user profile integration. The profile image should load according to the database value.
+
+3. Currently, my other classes are very much conflicting with my time for the project. It is almost finals week and I have been trying to complete work for two other math classes and a physics class. I should be finished with creating a user profile.
+
+
 ##**4/18 Scrum**
 
 **Brayan**
