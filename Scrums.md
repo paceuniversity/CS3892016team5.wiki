@@ -10,6 +10,14 @@
 
 3. As finals week approaches, things get hectic with regards to time. However I believe we will be able to finish the assigned tasks.
 
+**Evis**
+
+1. I have created the user profile view. You can upload a profile picture, and it interacts with the database. I have changed the function that created a user entity on Firebase. When a user is created now, it will be unique and each setting is unique to each user. Database login/customization seems to be almost complete.
+
+2. I will be working on error handling and interaction. For example if a user logs in or out, it should say successful or unsuccessful. We will be finishing up the project for the demo soon.
+
+3. Have not run into much issues until now.
+
 ##**4/25 Scrum**
 
 **Brayan**
