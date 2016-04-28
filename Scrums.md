@@ -4,7 +4,7 @@
 
 **Brayan**
 
-1. I have created new flowcharts for the _Help_ and _About_ pages for our app. These changes were committed to the develop branches. I still have to polish the content inside the pages and then merge the changes with the master branch.
+1. I have created new flowcharts for the _Help_ and _About_ pages for our app. These changes were committed to the _develop_ branch. I still have to polish the content inside the pages and then merge the changes with the master branch.
 
 2. For the next scrum I want to begin coordinating with my team members in planning out our demo presentation. Begin assigning tasks to explain key features of the app and how it works in general.
 
