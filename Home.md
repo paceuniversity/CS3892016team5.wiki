@@ -33,7 +33,7 @@ We can see an example of how a relationship between data works in Firebase looki
 
 |[[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]|
 |[[https://github.com/paceuniversity/CS3892016team5/blob/ProfileView/Demos/Architecture%20Diagram.png]]|
-
+|:-------------:|:------------:|:------------:|
 
 
 
