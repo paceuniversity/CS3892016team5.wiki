@@ -29,8 +29,7 @@ In order to represent couples data relations, Firebase suggest always using the 
 As we can see on the image below, there are two main entities: User and Events. Those entities will mainly hold all the information need for the App.
 We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
 
-![Firebase](http://i.imgur.com/rNTvbwt.png?2) 
-[[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]
+![Firebase](http://i.imgur.com/rNTvbwt.png?2)[[https://github.com/paceuniversity/CS3892016team5/blob/master/Demos/Screen%20Shot%202016-04-12%20at%207.39.57%20PM.png]]
 [[https://github.com/paceuniversity/CS3892016team5/blob/ProfileView/Demos/Architecture%20Diagram.png]]
 
 
