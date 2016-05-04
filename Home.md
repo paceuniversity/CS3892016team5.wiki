@@ -41,6 +41,7 @@ We can see an example of how a relationship between data works in Firebase looki
 > -  2. CocoaPods - Open source libraries/command line tools to help implement certain features such as Firebase
 > -  3. Viewcontrollers/Scenes - The core functions of our application
 > -  4. TableViews - A controller to implements lists/interactions with our app
+> -  5. Firebase - The core of our app. Observes any changes to our map/events/users and updates the database JSON
  
 
 
