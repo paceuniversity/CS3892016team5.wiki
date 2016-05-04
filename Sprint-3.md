@@ -13,7 +13,7 @@
 * US3 - Share events **(Ian)**
    * Place social media icons (Twitter, Facebook, Instagram, etc.)
    * Allow registered users to share events with their social media profiles
-* US4 - Edit my events **(Ian)**
+* US4 - Edit my events (Ian) **COMPLETE**
    * EX: Change date; change location; edit other event informations
 * US7 - Demonstrate interest in an event **(Ian)**
    * Allow volunteers to demonstrate interest in events. This will notify the event creator/manager that I want to attend or support that event
@@ -26,5 +26,9 @@
    * As a user, I want to have access to a knowledge base that gives guidance and explanations when needed about the app.
 * US25 - App About **(Brayan)**
    * As a user, I want to see the version number of the app, release date and credit to the authors of the app. 
+
+
+
+
 
 Back to [Home] (https://github.com/paceuniversity/CS3892016team5/wiki)
