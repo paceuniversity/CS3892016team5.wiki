@@ -51,7 +51,7 @@
 * US3, US4, US7, US13 & US24 were given MEDIUM priority. US14 & US25 was given LOW priority.
 
 
-Burndown Chart (Hours)
+**Burndown Chart (Hours)**
 
 * Evis: 15
 * Brayan: 12
@@ -59,6 +59,18 @@ Burndown Chart (Hours)
 * Gabriel: 14
 
 
+## Contributors
+![contributors](http://i.imgur.com/qqunUKe.png)
+
+## Traffic
+![traffic-1](http://i.imgur.com/YawhDZc.png)
+![traffic-2](http://i.imgur.com/tSHuS9l.png)
+
+## Code Frequency
+![code-freq](http://i.imgur.com/rKaXKi7.png)
+
+## Commits
+![commits](http://i.imgur.com/rNeUJwd.png)
 
 
 
