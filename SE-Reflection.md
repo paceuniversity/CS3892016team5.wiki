@@ -23,6 +23,8 @@ When our meetings could not be held in face-time, the team continued communicati
 
 * Gabriel was the primary designer, while Evis and Ian assisted too. Gabriel designed the icons and the final UI of the app. It was beneficial to have someone who has expertise in Photoshop and design because the design of the app is very much as important as the functionality. What could of improved was perhaps finalizing the UI earlier than we did.
 
+![design] (http://i.imgur.com/ilQSn2r.png)
+
 ### Implementation
 
 The implementation of a database was key to our app. We needed one for 2 primary reasons:
