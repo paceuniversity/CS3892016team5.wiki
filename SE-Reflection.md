@@ -60,10 +60,11 @@ User stories 2 & 5 required a database. Thus the implementation of one was put o
 
 The team consisted of 4 members:
 
-* Gabriel – Product Owner
-* Brayan – Scrum Master
-* Evis – Developer
-* Ian – Developer
+|     Evis    |      Brayan     |    Gabriel   |     Ian      |
+|:-------------:|:-------------:|:------------:|:------------:|
+| ![evis](http://i.imgur.com/eQHRhrm.jpg?2) | ![brayan](http://i.imgur.com/1vZn1BF.jpg?1) | ![](http://i.imgur.com/slpoDsR.jpg?2)             | ![](http://i.imgur.com/ZC0ISOR.jpg?2)              |
+| Developer | Scrum Master |  Product Owner |  Developer  |
+| el01403n@pace.edu  | bk29400n@pace.edu | gr06604n@pace.edu  | ic34882n@pace.edu  |
 
 
 What worked well was that our developers had vast experience with Swift programming, thus it made the decision easy as to which platform we would use to create our app. Brayan handled all things related to Scrums, Sprint retrospective & and postings on the Github Wiki. Gabriel helped with the early inception of the app and its functions and designs.
