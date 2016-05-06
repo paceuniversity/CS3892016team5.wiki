@@ -58,7 +58,7 @@ We can see an example of how a relationship between data works in Firebase looki
 > - [Scrums] (https://github.com/paceuniversity/CS3892016team5/wiki/Scrums)
 
 ###**Process Description**###
-> - Reflection on the process used during the project (to be done at the end of the semester)
+> - [SE Reflection] (https://github.com/paceuniversity/CS3892016team5/wiki/SE-Reflection)
 
 ###**Communication**###
 > - Slack App
