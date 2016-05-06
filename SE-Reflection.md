@@ -32,6 +32,7 @@ The implementation of a database was key to our app. We needed one for 2 primary
 
 We chose to implement Firebase as our back-end system. The service offers a NOSQL database that can be used to store and retrieve data. It offers an API that uses JSON for its transactions, so the whole content of the database can be thought as a JSON file. When architecting for Firebase, some design decisions were made. First of all, structures should be as flat as possible, making easy to access data without having to download the whole JSON structure, just by accessing the necessary keys. In order to represent couples data relations, Firebase suggest always using the key (imagine a dictionary) associated with desired data as the ID for the relation. As we can see on the image below, there are two main entities: User and Events. Those entities will mainly hold all the information need for the App. We can see an example of how a relationship between data works in Firebase looking at the fields ‘events_created’, ‘events_participating’ and ‘creator’. The placeholder (event_id or user_id) will be replaced for the actual key that index the user or the event within their respective dictionaries.
 
+[[https://github.com/paceuniversity/CS3892016team5/blob/ProfileView/Demos/Architecture%20Diagram.png]]
 
 ### Testing
 
@@ -46,6 +47,8 @@ The user stories dictated the evolution and maintenance of the app. Also each us
 * US5 – See list of events
 
 User stories 2 & 5 required a database. Thus the implementation of one was put on high importance. Once we got a back-end system to store things like user information, profile pictures and events, we began to focus on misc. features like Share events with social networks. Eventually came all together into our final builds of the app.
+
+![evolution] (http://i.imgur.com/ynfE2pz.png)
 
 ### Changes
 
