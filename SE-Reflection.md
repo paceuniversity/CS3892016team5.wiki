@@ -47,3 +47,29 @@ The user stories dictated the evolution and maintenance of the app. Also each us
 
 User stories 2 & 5 required a database. Thus the implementation of one was put on high importance. Once we got a back-end system to store things like user information, profile pictures and events, we began to focus on misc. features like Share events with social networks. Eventually came all together into our final builds of the app.
 
+### Changes
+
+* The team handles changes by constant communication through either slack, SMS or in-class scrums. Our 2 primary developers, Ian and Evis, handled this mostly in part because they needed to know who was working on what in order to avoid overlapping.
+
+* What also helped keep the changes organized was the creation of separate branches in our GitHub repository. For example, our Master branch was where we would merge workspaces from other branches like Develop and ProfileView that were used for feature implementation. If all 4 group members would only work off a single master branch, this could potentially create errors.
+
+### Team
+
+The team consisted of 4 members:
+
+* Gabriel – Product Owner
+* Brayan – Scrum Master
+* Evis – Developer
+* Ian – Developer
+
+
+What worked well was that our developers had vast experience with Swift programming, thus it made the decision easy as to which platform we would use to create our app. Brayan handled all things related to Scrums, Sprint retrospective & and postings on the Github Wiki. Gabriel helped with the early inception of the app and its functions and designs.
+What could have been improved was a more committed communication which at times felt half-hearted.
+
+
+### Communication
+
+* The team tried to communicate on a daily basis, especially after the end of Sprint 1.
+Scrums occurred at least twice a week. Slack communication happened every day, including weekends.
+What worked well was the available resources that we had (Slack, SMS, email, Skype)
+What did not work were the late responses early on, but that improved as time went on
