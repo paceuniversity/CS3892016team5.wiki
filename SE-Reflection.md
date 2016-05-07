@@ -19,7 +19,7 @@ When our meetings could not be held in face-time, the team continued communicati
 
 ### Design
 
-**Tools Used:** : Xcode, Photoshop, Illustrator, Firebase, GitHub, Fabric, Excel, CocoaPods (External Framework)
+**Tools Used:** : Xcode, Photoshop, Illustrator, Firebase, GitHub, Fabric, Excel, CocoaPods (Dependency Manager)
 
 * Gabriel was the primary designer, while Evis and Ian assisted too. Gabriel designed the icons and the final UI of the app. It was beneficial to have someone who has expertise in Photoshop and design because the design of the app is very much as important as the functionality. What could of improved was perhaps finalizing the UI earlier than we did.
 
